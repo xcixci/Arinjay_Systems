@@ -15,6 +15,14 @@ whatsapp_display: "+91 79720 28618"
 whatsapp_url: "https://wa.me/917972028618?text=Hi%20Arinjay%2C%20I%27d%20like%20to%20book%20a%20free%2015-minute%20call.%20My%20problem%2C%20in%20two%20lines%3A%20"
 linkedin: https://www.linkedin.com/in/arinjaykhadke
 
+# Enquiry form: sends into HubSpot (free). Leave the form ID empty to hide the form.
+hubspot_portal_id: ""
+hubspot_form_id: ""
+hubspot_region: "na1"
+
+# Cloudflare Web Analytics (free, no cookies). Leave empty to switch it off.
+cf_analytics_token: ""
+
 # Add your photo to assets/img/ and put its path here, e.g. /assets/img/arinjay.jpg
 photo: ""
 

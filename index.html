@@ -111,7 +111,7 @@ schema: true
           </div>
           <h3>A free call</h3>
           <p>Tell me what’s stuck and where it hurts: money, space, trade or the environment. If it isn’t something I can help with, I’ll say so, and point you to someone who can.</p>
-          <div class="dim"><i></i><span>15 MIN</span><i></i></div>
+          <div class="dim"><i></i><span>15 MIN · FREE</span><i></i></div>
         </li>
         <li class="detail rv">
           <div class="detail__top">
@@ -120,7 +120,7 @@ schema: true
           </div>
           <h3>A working session</h3>
           <p>We find the real problem together. You leave with a one-page priority map and an action blueprint your team can start on.</p>
-          <div class="dim"><i></i><span>90 MIN</span><i></i></div>
+          <div class="dim"><i></i><span>90 MIN · ₹7,500</span><i></i></div>
         </li>
         <li class="detail rv">
           <div class="detail__top">
@@ -184,7 +184,7 @@ schema: true
       <h2 class="h2 rv" id="systems-title" style="max-width: 16ch">When the answer is a system, I build it</h2>
       <div class="systems">
         <article class="system rv"><h3>Consultation</h3><p>Find what’s really wrong in your business and decide what to do about it, including expanding between India and the Gulf, Europe or Southern Africa.</p></article>
-        <article class="system rv"><h3>Build System</h3><p>Websites, WhatsApp enquiry systems and simple CRMs your team will actually use.</p></article>
+        <article class="system rv"><h3>Build System</h3><p>Websites, WhatsApp enquiry systems and simple CRMs your team will actually use. Websites from ₹15,000, live in about two weeks, and you keep every login.</p></article>
         <article class="system rv"><h3>Run System</h3><p>Clear processes, checklists and team training, so it runs without you watching.</p></article>
         <article class="system rv"><h3>Visibility System</h3><p>Getting your business found, and recommended, on Google and AI search.</p></article>
       </div>
@@ -216,7 +216,7 @@ schema: true
       <div class="faq">
         <details><summary>Who do you work with?</summary><p>Owners and founders of growing businesses in India, the Gulf, Europe and Southern Africa: hotels and resorts, clinics, schools and coaching institutes, manufacturers, consultancies and startups.</p></details>
         <details><summary>Is the first call really free?</summary><p>Yes. Fifteen minutes, no sales pitch. If your problem isn’t one I can help with, I’ll tell you, and point you to someone who can.</p></details>
-        <details><summary>What does it cost after that?</summary><p>The working session has one fixed price. Any build is quoted at a fixed price before work starts, so there are no surprises.</p></details>
+        <details><summary>What does it cost after that?</summary><p>The 90-minute working session is ₹7,500. Websites start at ₹15,000. Anything bigger gets a fixed price before work starts, so there are no surprises. Same prices for everyone.</p></details>
         <details><summary>Do you do digital transformation?</summary><p>Yes, at the size growing businesses actually need: one working system at a time, not a two-year programme.</p></details>
         <details><summary>Do you work in person?</summary><p>In person in Nagpur, and online anywhere.</p></details>
         <details><summary>Do you only advise, or do you also build?</summary><p>Both. Some problems need a clear plan, some need a working system. I do either, or both.</p></details>
@@ -250,11 +250,34 @@ schema: true
 
   <section class="sec grid-blue on-blue contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <h2 class="h2 rv" id="contact-title">Got a problem worth solving?</h2>
-      <p class="contact__lede">Tell me in two lines what’s stuck. We’ll find a time to talk.</p>
-      <div class="contact__row">
-        <a class="btn btn--red" href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">{% include wa-icon.html %}Message me on WhatsApp</a>
-        <p class="contact__alt">Or email <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>WhatsApp {{ site.whatsapp_display }}</p>
+      <div class="contact__grid">
+        <div class="contact__intro">
+          <h2 class="h2 rv" id="contact-title">Got a problem worth solving?</h2>
+          <p class="contact__lede">Tell me in two lines what’s stuck. I’ll reply the same day with a time to talk.</p>
+          <div class="contact__row">
+            <a class="btn btn--red" href="{{ site.whatsapp_url }}" target="_blank" rel="noopener">{% include wa-icon.html %}Message me on WhatsApp</a>
+            <p class="contact__alt">Or email <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>WhatsApp {{ site.whatsapp_display }}</p>
+          </div>
+        </div>
+        {% if site.hubspot_form_id != "" %}
+        <form class="form" id="enquiry" novalidate
+              data-portal="{{ site.hubspot_portal_id }}" data-form="{{ site.hubspot_form_id }}" data-region="{{ site.hubspot_region }}" data-wa="{{ site.whatsapp_url }}">
+          <p class="label form__label">ENQUIRY SHEET</p>
+          <div class="form__fields">
+            <label class="field"><span>Your name</span><input name="firstname" type="text" autocomplete="name" required></label>
+            <label class="field"><span>WhatsApp number</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+            <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+            <label class="field"><span>Business <em>(optional)</em></span><input name="company" type="text" autocomplete="organization"></label>
+            <label class="field field--wide"><span>What’s stuck? Two lines is enough.</span><textarea name="message" rows="3" required></textarea></label>
+            <label class="hp" aria-hidden="true">Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <div class="form__foot">
+            <button class="btn btn--red" type="submit">Send</button>
+            <p class="form__note">I use these details only to reply to you.</p>
+          </div>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+        {% endif %}
       </div>
     </div>
   </section>

@@ -11,6 +11,6 @@
         <div><p class="k">ELSEWHERE</p><p class="v"><a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% if site.posts.size > 0 %} · <a href="{{ '/redlines/' | relative_url }}">Redlines</a>{% endif %}</p></div>
       </div>
     </div>
-    <p class="fineprint">This site uses no cookies and collects no personal data. Anything you send by WhatsApp or email is used only to reply to you. © {{ site.time | date: "%Y" }} Arinjay Business Systems, Nagpur.</p>
+    <p class="fineprint">This site uses no cookies.{% if site.cf_analytics_token != "" %} Visits are counted with Cloudflare Web Analytics, which stores nothing on your device.{% endif %} Anything you send {% if site.hubspot_form_id != "" %}through the form (kept in HubSpot, the CRM I use), {% endif %}by WhatsApp or by email is used only to reply to you. © {{ site.time | date: "%Y" }} Arinjay Business Systems, Nagpur.</p>
   </div>
 </footer>
