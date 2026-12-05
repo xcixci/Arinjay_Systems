@@ -4,10 +4,8 @@ description: >-
   Arinjay Khadke helps people and businesses in India, the Gulf, Europe and Southern Africa solve
   complex business problems with practical tech and fresh thinking.
   Book a free 15-minute call.
-# Until the domain moves, the site lives at xcixci.github.io/Arinjay_Systems.
-# On domain day: url -> https://arinjaysystems.com, baseurl -> "", and add the CNAME file back.
-url: https://xcixci.github.io
-baseurl: /Arinjay_Systems
+url: https://arinjaysystems.com
+baseurl: ""
 lang: en-IN
 timezone: Asia/Kolkata
 
